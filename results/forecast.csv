@@ -1,0 +1,17 @@
+city,week,forecast,low,high
+Bengaluru,17,1148,1074,1221
+Bengaluru,18,1123,1049,1196
+Bengaluru,19,1098,1025,1171
+Bengaluru,20,1073,1000,1147
+Gurugram,17,633,589,677
+Gurugram,18,628,584,672
+Gurugram,19,623,579,668
+Gurugram,20,619,574,663
+Hyderabad,17,580,540,619
+Hyderabad,18,568,528,608
+Hyderabad,19,556,516,596
+Hyderabad,20,544,505,584
+Mumbai,17,1075,989,1162
+Mumbai,18,1065,978,1152
+Mumbai,19,1055,968,1142
+Mumbai,20,1045,958,1131

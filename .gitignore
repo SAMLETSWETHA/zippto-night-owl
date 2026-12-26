@@ -1,0 +1,4 @@
+data/*.csv
+data/cost_sheet.json
+__pycache__/
+*.zip

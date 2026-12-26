@@ -1,0 +1,3 @@
+experiment_group,before_store,breakeven_orders_per_store_night,actual_orders_per_store_night
+control,61.99,37.1,32.7
+free_delivery,37.26,61.7,32.7
