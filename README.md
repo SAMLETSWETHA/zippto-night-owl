@@ -45,7 +45,6 @@ flowchart LR
 - **ReportLab:** PDF report
 - **GitHub:** code storage
 - **Streamlit Community Cloud:** deployment
-- **AI (Claude):** wrote the code and draft report
 
 ## Deployment
 The code is pushed to GitHub. Streamlit Community Cloud reads `requirements.txt` and runs `app.py`, giving a public link.
