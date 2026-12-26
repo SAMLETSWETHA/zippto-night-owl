@@ -49,5 +49,5 @@ flowchart LR
 ## Deployment
 The code is pushed to GitHub. Streamlit Community Cloud reads `requirements.txt` and runs `app.py`, giving a public link.
 
-**Live dashboard:** add your link here
-**Full report:** [REPORT.pdf](REPORT.pdf)
+**Live dashboard:** https://zippto-night-owl-swetha.streamlit.app/
+**Full report:** https://github.com/SAMLETSWETHA/zippto-night-owl/blob/main/REPORT.pdf
